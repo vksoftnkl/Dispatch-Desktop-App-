@@ -1,0 +1,45 @@
+# Qt Creator user/session files
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qmlproject.user
+*.qmlproject.user.*
+
+# Build folders
+build*/
+debug/
+release/
+Debug/
+Release/
+
+# Qt build generated files
+moc_*
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+Makefile
+Makefile.*
+.qmake.stash
+
+# Qt Creator / clangd cache
+.qtc_clangd/
+.cache/
+.clangd/
+
+# CMake, if any
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
